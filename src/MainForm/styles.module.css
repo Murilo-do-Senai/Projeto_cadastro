@@ -1,0 +1,35 @@
+.formularioContainer{
+    background-color: #ffffff;
+    padding: 1.25rem;
+    border-radius: 0.3rem;
+    box-shadow: 0 0.2rem 0.4rem;
+}
+
+.titulo{
+    color:var(--Texto);
+    margin-bottom: 1rem;
+}
+
+.pularLinha{
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 1.25rem;
+}
+
+.label{
+    color:var(--Texto);
+    border-color: var(--Cartao);
+    border-radius: 0.2rem;
+}
+
+.estiloSelect {
+    padding: 0.625rem;
+    border-color: var(--Texto);
+    border-radius: 0.2rem;
+}
+
+.alinharBotao{
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 1.5rem;
+}

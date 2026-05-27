@@ -1,0 +1,32 @@
+.botao {
+    width: 5rem;
+    height:2rem;
+    background-color: var(--Cartao);
+    border: none;
+    border-radius: 1rem;
+    color: var(--Texto-2);
+    font-weight: bold;
+    cursor: pointer;
+    transition: filter 0.3s ease, transform 0.3s ease;
+    box-shadow:0rem 0.35rem #423186;
+    display: felx;
+    align-items: center;
+    justify-content: center;
+}
+
+.botao:hover{
+    transform: scale(1.02);
+}
+
+.botao:disabled {
+    background-color: var(--Texto-1);
+    color: var(--Texto-2);
+    cursor: not-allowed;
+    filter: none;
+    transform: none;
+}
+
+.botao:active {
+    transform: translateY(4px);
+    box-shadow:0rem 0.30rem #423186;
+}

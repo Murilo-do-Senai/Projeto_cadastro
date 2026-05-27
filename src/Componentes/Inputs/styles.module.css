@@ -1,0 +1,21 @@
+.input{
+    width: 80%;
+    padding: 0.625rem;
+    border: 0.1rem solid var(--Texto);
+    border-radius:0.5rem ;
+   color: var(--Texto-2);
+   background-color: var(--Cor-de-Fundo);
+}
+
+.input:focus{
+    outline:none;
+    border-color:var(--Texto-2);
+    box-shadow: 0 0 0 0.2rem var(--Cartao);
+}
+
+.input:disabled {
+    background-color: var(--Texto-2);
+    color:var(--Texto);
+    cursor: not-allowed;
+}
+

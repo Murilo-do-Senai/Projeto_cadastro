@@ -1,0 +1,38 @@
+.cartao {
+    width: 35rem;
+    height: auto;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    flex-direction: column;
+    background-color: var(--Cartao-fundo); 
+    margin-bottom:2rem ;
+    padding-bottom: 1.1rem;;
+}
+
+.titulos{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap:1.5rem;
+    
+}
+
+.Titulo1{
+    color: var(--Texto-2);
+    background-color: var(--Cartao);
+    text-align: justify;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    height: 4rem;
+    
+}
+
+.Titulo2{
+    color: var(--Texto);
+    width: 100%;
+        text-align: justify;
+    display: flex;
+    align-items: center;
+}
